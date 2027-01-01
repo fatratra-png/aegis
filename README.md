@@ -10,16 +10,17 @@ Aegis is not related to Aegis Authenticator, the Android app for one-time codes.
 
 ## Status
 
-Phase 0: project setup. Aegis cannot store passwords yet. The full plan is in
-[docs/SPEC.md](docs/SPEC.md).
+Phase 1: the encrypted vault works and is tested, but has no interface yet, so you
+cannot use Aegis. The full plan is in [docs/SPEC.md](docs/SPEC.md), and the file
+format in [docs/file-format.md](docs/file-format.md).
 
-## What it will protect against
+## What it protects against
 
 - Someone who steals your laptop or copies the vault file while it is locked.
 - Someone who modifies the vault file: the change is detected.
 - A crash or power cut during a save.
 
-## What it will not protect against
+## What it does not protect against
 
 - Malware, a keylogger or an administrator on your machine while the vault is open.
 - A weak master password.
@@ -46,5 +47,5 @@ version by itself.
 
 - [Contributing](CONTRIBUTING.md)
 - [Reporting a vulnerability](SECURITY.md)
-- [Learning notes](docs/learning/phase-0.md), one per phase
+- [Learning notes](docs/learning), one per phase
 - [MIT licence](LICENSE)
