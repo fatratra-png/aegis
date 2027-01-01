@@ -1,0 +1,20 @@
+# Build output
+/aegis
+/dist/
+*.exe
+*.test
+*.out
+
+# Never commit vaults, exports or credentials
+*.vault
+*.bak
+*.tmp
+*.lock
+*export*.json
+.env
+.env.*
+
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
