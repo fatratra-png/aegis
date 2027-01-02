@@ -6,6 +6,7 @@
 *.out
 
 # Never commit vaults, exports or credentials
+*.aegis
 *.vault
 *.bak
 *.tmp

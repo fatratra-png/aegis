@@ -1,8 +1,8 @@
 # Threat model
 
 A threat model says who we defend against, what they can do, and where our
-protection stops. This one describes the design in [SPEC.md](SPEC.md). Nothing
-here is implemented yet.
+protection stops. This one describes the design in [SPEC.md](SPEC.md). The vault
+file is implemented. The clipboard and the interface are not yet.
 
 ## What we protect
 
